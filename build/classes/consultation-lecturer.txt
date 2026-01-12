@@ -1,0 +1,3 @@
+070647,Benny Lam,12,January,12:00 - 13:00,no
+070647,Jin Chong,12,January,12:00 - 15:00,yes
+070647,Benny Lam,12,January,12:00 - 13:00,no
